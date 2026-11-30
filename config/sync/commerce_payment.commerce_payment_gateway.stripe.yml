@@ -1,6 +1,6 @@
 uuid: b3b7e34f-6d95-46df-a4f3-19396e6b2603
 langcode: en
-status: false
+status: true
 dependencies:
   module:
     - commerce_stripe

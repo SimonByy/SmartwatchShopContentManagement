@@ -1,0 +1,28 @@
+uuid: 47b981a3-7ad5-4a89-aae7-ef5c54dbff48
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.shop_search
+  module:
+    - system
+    - views
+  theme:
+    - smartwatch_theme
+id: smartwatch_theme_exposedformshop_searchpage_1
+theme: smartwatch_theme
+region: sidebar_first
+weight: 0
+provider: null
+plugin: 'views_exposed_filter_block:shop_search-page_1'
+settings:
+  id: 'views_exposed_filter_block:shop_search-page_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /shop

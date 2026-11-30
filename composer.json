@@ -17,6 +17,7 @@
     "require": {
         "composer/installers": "^2.3",
         "drupal/admin_toolbar": "^3.6",
+        "drupal/better_exposed_filters": "^7.2",
         "drupal/bootstrap_barrio": "^5.5",
         "drupal/commerce": "^3.3",
         "drupal/commerce_stripe": "^2.2",
@@ -24,8 +25,10 @@
         "drupal/core-project-message": "^11.4",
         "drupal/core-recipe-unpack": "^11.4",
         "drupal/core-recommended": "^11.4",
+        "drupal/facets": "^3.0",
         "drupal/masquerade": "^2.2",
         "drupal/pathauto": "^1.15",
+        "drupal/search_api": "^1.43",
         "drush/drush": "^13.8"
     },
     "conflict": {

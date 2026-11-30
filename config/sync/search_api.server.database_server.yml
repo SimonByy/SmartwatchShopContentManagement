@@ -1,0 +1,15 @@
+uuid: 1bd2087e-d231-42cb-8c95-ad53933e1a39
+langcode: en
+status: true
+dependencies:
+  module:
+    - search_api_db
+id: database_server
+name: 'Database server'
+description: ''
+backend: search_api_db
+backend_config:
+  database: 'default:default'
+  min_chars: 1
+  matching: words
+  phrase: bigram

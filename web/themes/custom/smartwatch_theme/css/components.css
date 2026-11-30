@@ -421,43 +421,71 @@ h3 {
     background: var(--sw-lime);
     font-weight: 700;
 }
+
 /*checkout pagina */
 .layout-region-checkout-main,
 .layout-region-checkout-secondary {
-  background: #fff;
-  border-radius: 16px;
-  padding: 1.5rem;
+    background: #fff;
+    border-radius: 16px;
+    padding: 1.5rem;
 }
 
 .layout-region-checkout-secondary {
-  border-top: 4px solid var(--sw-lime);
+    border-top: 4px solid var(--sw-lime);
 }
 
 .layout-region-checkout-secondary h2,
 .layout-region-checkout-secondary h3 {
-  font-size: 1.25rem;
-  color: var(--sw-navy);
+    font-size: 1.25rem;
+    color: var(--sw-navy);
 }
 
 .layout-region-checkout-secondary .views-field-purchased-entity {
-  font-weight: 700;
-  color: var(--sw-navy);
+    font-weight: 700;
+    color: var(--sw-navy);
 }
 
 /* continue knop */
 .layout-region-checkout-footer .form-submit,
 .checkout-pane .form-submit,
 #edit-actions-next {
-  width: auto;
-  padding: 0.6rem 2rem;
+    width: auto;
+    padding: 0.6rem 2rem;
 }
 
 /* edit adres */
 [data-drupal-selector$="edit-button"] {
-  width: auto;
-  background: transparent;
-  border: 2px solid var(--sw-navy);
-  color: var(--sw-navy);
-  padding: 0.3rem 1rem;
-  font-size: 0.9rem;
+    width: auto;
+    background: transparent;
+    border: 2px solid var(--sw-navy);
+    color: var(--sw-navy);
+    padding: 0.3rem 1rem;
+    font-size: 0.9rem;
+}
+
+/* zijbalk search api */
+#sidebar_first .views-exposed-form .d-flex {
+    display: block !important;
+}
+
+#sidebar_first .views-exposed-form fieldset,
+#sidebar_first .views-exposed-form .form-item,
+#sidebar_first .views-exposed-form .form-actions {
+    width: 100%;
+    margin: 0 0 1.25rem;
+}
+
+#sidebar_first .views-exposed-form ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+#sidebar_first .views-exposed-form ul ul {
+    padding-left: 1.25rem;
+}
+
+#sidebar_first .views-exposed-form legend {
+    font-size: 1.1rem;
+    font-weight: 700;
 }
