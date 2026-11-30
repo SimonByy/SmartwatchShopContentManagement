@@ -6,7 +6,6 @@ dependencies:
     - field.storage.node.field_antwoord
     - field.storage.node.field_faq_categorie
     - node.type.faq
-    - system.menu.admin
   module:
     - node
     - options
@@ -353,10 +352,14 @@ display:
       display_extenders: {  }
       path: faq
       menu:
-        type: normal
+        type: none
         title: FAQ
+        description: ''
+        weight: 0
+        expanded: false
         menu_name: admin
         parent: ''
+        context: '0'
     cache_metadata:
       max-age: -1
       contexts:
