@@ -489,3 +489,23 @@ h3 {
     font-size: 1.1rem;
     font-weight: 700;
 }
+
+/* Hero: tweede knop "Do the test" */
+.sw-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.sw-hero__actions .btn-outline-light {
+    border: 2px solid #C6F432;
+    color: #C6F432;
+    border-radius: 999px;
+    padding: 0.6rem 1.5rem;
+    font-weight: 700;
+}
+
+.sw-hero__actions .btn-outline-light:hover {
+    background: #C6F432;
+    color: #0F172A;
+}
