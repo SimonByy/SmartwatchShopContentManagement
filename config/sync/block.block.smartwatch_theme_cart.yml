@@ -9,7 +9,7 @@ dependencies:
 id: smartwatch_theme_cart
 theme: smartwatch_theme
 region: top_header
-weight: 0
+weight: -9
 provider: null
 plugin: commerce_cart
 settings:

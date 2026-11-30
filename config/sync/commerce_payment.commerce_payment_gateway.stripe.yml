@@ -1,0 +1,71 @@
+uuid: b3b7e34f-6d95-46df-a4f3-19396e6b2603
+langcode: en
+status: false
+dependencies:
+  module:
+    - commerce_stripe
+id: stripe
+label: Stripe
+weight: -10
+plugin: stripe_payment_element
+configuration:
+  display_label: 'Stripe Payment Element'
+  mode: test
+  payment_method_types:
+    - stripe_default
+  collect_billing_information: true
+  api_version: null
+  authentication_method: api_keys
+  access_token: ''
+  stripe_user_id: ''
+  publishable_key: pk_test_51UfiuPKk4YgBNigs2kVHqUaxySF7PCF8DmafYsX7YsNdasxvNA8G2cE2JrxPRIWYSl4cL7reHxqLU6vp4vhxXMi900Cq1IrVbr
+  secret_key: ''
+  express_checkout:
+    enable_on_cart: true
+    allowed_payment_method_types:
+      paypal: paypal
+      applePay: applePay
+      link: link
+      amazonPay: '0'
+      googlePay: '0'
+      klarna: '0'
+    button_styles:
+      applePay:
+        theme: black
+        type: plain
+      googlePay:
+        theme: black
+        type: buy
+    collect_phone_number: false
+    collect_billing_address: true
+  webhook_signing_secret: ''
+  payment_method_usage: on_session
+  capture_method: automatic
+  style:
+    theme: stripe
+    layout: tabs
+  checkout_form_display_label:
+    custom_label: ''
+    show_payment_method_logos: 'no'
+    include_logos:
+      amex: amex
+      discover: discover
+      mastercard: mastercard
+      visa: visa
+      klarna: '0'
+      wechat_pay: '0'
+      paypal: '0'
+      link: '0'
+      alipay: '0'
+      affirm: '0'
+      dinersclub: '0'
+      jcb: '0'
+      maestro: '0'
+      unionpay: '0'
+      applepay: '0'
+      googlepay: '0'
+      cashapp: '0'
+      amazon_pay: '0'
+      us_bank_account: '0'
+conditions: {  }
+conditionOperator: AND

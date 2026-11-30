@@ -7,4 +7,5 @@
 /web/sites/*/files/
 /web/sites/*/settings.local.php
 *.sql
-*.sql.gz*:Zone.Identifier
+*.sql.gz
+*:Zone.Identifier

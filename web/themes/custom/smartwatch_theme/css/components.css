@@ -389,3 +389,75 @@ h3 {
     margin-top: 0.25rem;
     color: var(--sw-text);
 }
+
+/* productpagina*/
+/* top marge goed zetten */
+.sw-product > .row {
+    margin-top: 0;
+}
+
+/* kleuren atrtribuut klikbaar maken */
+.product--rendered-attribute .form-check {
+    display: inline-block;
+    padding-left: 0;
+    margin: 0 0.5rem 0.5rem 0;
+}
+
+.product--rendered-attribute .form-check-label {
+    display: inline-block;
+    padding: 0.4rem 1rem;
+    border: 2px solid #CBD5E1;
+    border-radius: 999px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.product--rendered-attribute .form-check-label:hover {
+    border-color: var(--sw-navy);
+}
+
+.product--rendered-attribute input:checked + .form-check-label {
+    border-color: var(--sw-navy);
+    background: var(--sw-lime);
+    font-weight: 700;
+}
+/*checkout pagina */
+.layout-region-checkout-main,
+.layout-region-checkout-secondary {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.layout-region-checkout-secondary {
+  border-top: 4px solid var(--sw-lime);
+}
+
+.layout-region-checkout-secondary h2,
+.layout-region-checkout-secondary h3 {
+  font-size: 1.25rem;
+  color: var(--sw-navy);
+}
+
+.layout-region-checkout-secondary .views-field-purchased-entity {
+  font-weight: 700;
+  color: var(--sw-navy);
+}
+
+/* continue knop */
+.layout-region-checkout-footer .form-submit,
+.checkout-pane .form-submit,
+#edit-actions-next {
+  width: auto;
+  padding: 0.6rem 2rem;
+}
+
+/* edit adres */
+[data-drupal-selector$="edit-button"] {
+  width: auto;
+  background: transparent;
+  border: 2px solid var(--sw-navy);
+  color: var(--sw-navy);
+  padding: 0.3rem 1rem;
+  font-size: 0.9rem;
+}

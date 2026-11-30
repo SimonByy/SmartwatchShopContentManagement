@@ -11,7 +11,7 @@ _core:
 id: smartwatch_theme_help
 theme: smartwatch_theme
 region: top_header
-weight: 0
+weight: -8
 provider: null
 plugin: help_block
 settings:

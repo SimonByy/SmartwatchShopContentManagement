@@ -12,7 +12,7 @@ dependencies:
 id: smartwatch_theme_views_block__fits_your_watch_block_1
 theme: smartwatch_theme
 region: content
-weight: -5
+weight: -6
 provider: null
 plugin: 'views_block:fits_your_watch-block_1'
 settings:

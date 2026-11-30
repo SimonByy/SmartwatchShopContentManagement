@@ -11,7 +11,7 @@ _core:
 id: smartwatch_theme_powered
 theme: smartwatch_theme
 region: top_header
-weight: 0
+weight: -7
 provider: null
 plugin: system_powered_by_block
 settings:
