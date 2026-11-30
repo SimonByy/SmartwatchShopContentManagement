@@ -1,0 +1,22 @@
+uuid: f7667cee-9a2c-4d10-9b6b-500bdad815b1
+langcode: en
+status: true
+dependencies:
+  module:
+    - commerce_cart
+  theme:
+    - smartwatch_theme
+id: smartwatch_theme_cart
+theme: smartwatch_theme
+region: top_header
+weight: 0
+provider: null
+plugin: commerce_cart
+settings:
+  id: commerce_cart
+  label: Cart
+  label_display: visible
+  provider: commerce_cart
+  dropdown: true
+  show_if_empty: true
+visibility: {  }

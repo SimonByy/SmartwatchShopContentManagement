@@ -1,0 +1,23 @@
+uuid: 3cfde692-e623-44c4-a2a2-c581b5a01ff7
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:9608d67f-1be7-4b74-930b-dda0ac6c84aa'
+  module:
+    - block_content
+  theme:
+    - smartwatch_theme
+id: smartwatch_theme_footer_3
+theme: smartwatch_theme
+region: footer_fourth
+weight: -8
+provider: null
+plugin: 'block_content:9608d67f-1be7-4b74-930b-dda0ac6c84aa'
+settings:
+  id: 'block_content:9608d67f-1be7-4b74-930b-dda0ac6c84aa'
+  label: Footer
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,25 @@
+uuid: 92a40429-58bc-4fe9-a19b-1b2c0eb8a999
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.footer
+  module:
+    - system
+  theme:
+    - smartwatch_theme
+id: smartwatch_theme_footer
+theme: smartwatch_theme
+region: footer_first
+weight: 0
+provider: null
+plugin: 'system_menu_block:footer'
+settings:
+  id: 'system_menu_block:footer'
+  label: Footer
+  label_display: visible
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: false
+visibility: {  }
