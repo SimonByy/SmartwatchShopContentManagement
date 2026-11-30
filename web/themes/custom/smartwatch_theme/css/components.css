@@ -324,3 +324,68 @@ h3 {
 .sw-product--accessory .sw-specs .field__items .field__item:hover {
     background: var(--sw-lime);
 }
+
+/*homepage voordelen*/
+.layout--threecol-section--33-34-33 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 3rem 0;
+}
+
+@media (min-width: 768px) {
+    .layout--threecol-section--33-34-33 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.layout--threecol-section--33-34-33 > .layout__region {
+    flex: none;
+    width: auto;
+    background: #fff;
+    border-radius: 16px;
+    border-top: 4px solid var(--sw-lime);
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.06);
+}
+
+.layout--threecol-section--33-34-33 h2 {
+    font-size: 1.25rem;
+    color: var(--sw-navy);
+    margin-bottom: 0.5rem;
+}
+
+.layout--threecol-section--33-34-33 p {
+    color: var(--sw-text);
+    margin-bottom: 0.25rem;
+}
+
+/* faq */
+.view-faq {
+    max-width: 900px;
+}
+
+.view-faq h3 {
+    margin-top: 2rem;
+    color: var(--sw-navy);
+    border-bottom: 3px solid var(--sw-lime);
+    display: inline-block;
+}
+
+.view-faq .faq-item {
+    background: #fff;
+    border-left: 4px solid var(--sw-lime);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.view-faq .views-field-title {
+    font-weight: 700;
+    color: var(--sw-navy);
+}
+
+.view-faq .views-field-field-antwoord {
+    margin-top: 0.25rem;
+    color: var(--sw-text);
+}

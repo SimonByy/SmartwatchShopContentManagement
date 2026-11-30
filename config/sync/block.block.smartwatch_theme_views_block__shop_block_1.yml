@@ -1,6 +1,6 @@
 uuid: 2b13091c-9d77-4183-9437-4d5cfca98596
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - views.view.shop

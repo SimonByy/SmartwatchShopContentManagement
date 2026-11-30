@@ -459,6 +459,7 @@ display:
       menu:
         type: normal
         title: Shop
+        weight: -47
         menu_name: main
         parent: ''
     cache_metadata:

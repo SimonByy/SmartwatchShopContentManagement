@@ -10,14 +10,14 @@ dependencies:
     - smartwatch_theme
 id: smartwatch_theme_footer_3
 theme: smartwatch_theme
-region: footer_fourth
+region: footer_fifth
 weight: -8
 provider: null
 plugin: 'block_content:9608d67f-1be7-4b74-930b-dda0ac6c84aa'
 settings:
   id: 'block_content:9608d67f-1be7-4b74-930b-dda0ac6c84aa'
   label: Footer
-  label_display: visible
+  label_display: '0'
   provider: block_content
   view_mode: full
 visibility: {  }

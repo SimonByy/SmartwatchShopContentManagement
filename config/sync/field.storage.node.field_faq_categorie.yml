@@ -13,16 +13,16 @@ settings:
   allowed_values:
     -
       value: waarden_bestellen
-      label: Bestellen
+      label: Ordering
     -
       value: verzending_retour
-      label: 'Verzending & retour'
+      label: 'Shipping & returns'
     -
       value: garantie
-      label: Garantie
+      label: Warranty
     -
       value: productvragen
-      label: Productvragen
+      label: 'Product questions'
   allowed_values_function: ''
 module: options
 locked: false
