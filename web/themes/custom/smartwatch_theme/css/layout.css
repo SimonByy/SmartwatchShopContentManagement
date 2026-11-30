@@ -60,13 +60,17 @@
     background-color: var(--sw-navy) !important;
 }
 
-/* logo grootte */
-.navbar-brand img {
-    height: 64px;
-    width: auto;
+.site-footer :hover {
+    color: #C6F432;
 }
 
-@media (max-width: 767.98px) {
+/* logo grootte */
+.navbar-brand img {
+    height: 80px;
+
+}
+
+@media (max-width: 780px) {
     .navbar-brand img {
         height: 48px;
     }
