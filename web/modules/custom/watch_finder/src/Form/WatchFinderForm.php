@@ -2,9 +2,13 @@
 
 namespace Drupal\watch_finder\Form;
 
+use Drupal\Component\Utility\Html;
 use Drupal\Core\Form\FormBase;
 use Drupal\Core\Form\FormStateInterface;
 
+/**
+ * Watch Finder
+ */
 class WatchFinderForm extends FormBase {
 
   /**
@@ -24,7 +28,6 @@ class WatchFinderForm extends FormBase {
     foreach ($storage->loadTree('sporten') as $term) {
       $sports[$term->tid] = $term->name;
     }
-
 
     $platforms = [];
     foreach ($storage->loadTree('compatibiliteit') as $term) {
@@ -62,32 +65,63 @@ class WatchFinderForm extends FormBase {
       '#value' => $this->t('Find my watch'),
     ];
 
-    // Resultaten tonen
+    // Resultaten tonen.
     $ids = $form_state->get('results');
     if ($ids !== NULL) {
+      $form['results'] = [
+        '#type' => 'container',
+        '#attributes' => ['class' => ['wf-results']],
+        '#weight' => 100,
+        'title' => [
+          '#markup' => '<h2 class="wf-results__title">' . $this->t('Watches that fit you') . '</h2>',
+        ],
+      ];
+
       if (empty($ids)) {
-        $form['results'] = [
-          '#markup' => '<p>' . $this->t('No watch matches your choices. Try a higher budget.') . '</p>',
-          '#weight' => 100,
+        $form['results']['empty'] = [
+          '#markup' => '<p class="wf-results__empty">' . $this->t('No watch matches your choices. Try a higher budget or another sport.') . '</p>',
         ];
       }
       else {
-        $items = [];
-        $products = \Drupal::entityTypeManager()->getStorage('commerce_product')->loadMultiple($ids);
-        foreach ($products as $product) {
-          $price = $product->getDefaultVariation()->getPrice()->getNumber();
-          $items[] = [
-            '#type' => 'link',
-            '#title' => $product->label() . ' – € ' . number_format((float) $price, 2, ',', '.'),
-            '#url' => $product->toUrl(),
-          ];
-        }
-        $form['results'] = [
-          '#theme' => 'item_list',
-          '#title' => $this->t('Watches that fit you'),
-          '#items' => $items,
-          '#weight' => 100,
+        $form['results']['grid'] = [
+          '#type' => 'container',
+          '#attributes' => ['class' => ['wf-grid']],
         ];
+
+        $products = \Drupal::entityTypeManager()->getStorage('commerce_product')->loadMultiple($ids);
+        foreach ($products as $id => $product) {
+          $price = $product->getDefaultVariation()->getPrice()->getNumber();
+
+          $card = [
+            '#type' => 'container',
+            '#attributes' => ['class' => ['wf-card']],
+          ];
+
+          // opmaak foto van rstulataat.
+          if (!$product->get('field_images')->isEmpty()) {
+            $card['image'] = [
+              '#theme' => 'image',
+              '#uri' => $product->get('field_images')->entity->getFileUri(),
+              '#alt' => $product->label(),
+              '#attributes' => ['class' => ['wf-card__img']],
+            ];
+          }
+
+          $card['title'] = [
+            '#markup' => '<h3 class="wf-card__title">' . Html::escape($product->label()) . '</h3>',
+          ];
+          $card['price'] = [
+            '#markup' => '<p class="wf-card__price">€ ' . number_format((float) $price, 2, ',', '.') . '</p>',
+          ];
+          $card['link'] = [
+            '#type' => 'link',
+            '#title' => $this->t('View watch'),
+            '#url' => $product->toUrl(),
+            '#attributes' => ['class' => ['btn', 'wf-card__btn']],
+          ];
+
+          $form['results']['grid'][$id] = $card;
+        }
       }
     }
 
@@ -102,7 +136,7 @@ class WatchFinderForm extends FormBase {
     $budget = (int) $form_state->getValue('budget');
     $platform = (int) $form_state->getValue('platform');
 
-    // 1. Zoekopdracht opslaan in de eigen tabel databse api.
+    // 1. Zoekopdracht opslaan in database api.
     \Drupal::database()->insert('watch_finder_search')
       ->fields([
         'sport' => $sport,
@@ -112,7 +146,7 @@ class WatchFinderForm extends FormBase {
       ])
       ->execute();
 
-    // 2. Passende horloges zoeken via een entity query.
+    // 2. Passende horloges zoeken via entity query.
     $ids = \Drupal::entityQuery('commerce_product')
       ->accessCheck(TRUE)
       ->condition('type', 'smartwatch')
