@@ -1,0 +1,42 @@
+<?php
+
+/** Implements hook_schema(). */
+
+function watch_finder_schema() {
+  $schema['watch_finder_search'] = [
+    'description' => 'Stores every Watch Finder search.',
+    'fields' => [
+      'id' => [
+        'type' => 'serial',
+        'unsigned' => TRUE,
+        'not null' => TRUE,
+      ],
+      'sport' => [
+        'description' => 'Term ID of the chosen sport.',
+        'type' => 'int',
+        'unsigned' => TRUE,
+        'not null' => TRUE,
+      ],
+      'budget' => [
+        'description' => 'Maximum price in EUR.',
+        'type' => 'int',
+        'unsigned' => TRUE,
+        'not null' => TRUE,
+      ],
+      'platform' => [
+        'description' => 'Term ID of the chosen platform.',
+        'type' => 'int',
+        'unsigned' => TRUE,
+        'not null' => TRUE,
+      ],
+      'created' => [
+        'description' => 'Timestamp of the search.',
+        'type' => 'int',
+        'not null' => TRUE,
+        'default' => 0,
+      ],
+    ],
+    'primary key' => ['id'],
+  ];
+  return $schema;
+}

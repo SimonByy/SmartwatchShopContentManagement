@@ -1,0 +1,7 @@
+name: Watch Finder
+type: module
+description: "Helps visitors find a matching smartwatch and logs every search."
+package: Custom
+core_version_requirement: ^10 || ^11
+dependencies:
+  - commerce:commerce_product

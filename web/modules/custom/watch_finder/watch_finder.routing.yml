@@ -1,0 +1,7 @@
+watch_finder.form:
+  path: "/watch-finder"
+  defaults:
+    _form: '\Drupal\watch_finder\Form\WatchFinderForm'
+    _title: "Find the watch that fits you"
+  requirements:
+    _permission: "access content"
