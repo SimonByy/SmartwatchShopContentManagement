@@ -9,3 +9,11 @@
 *.sql
 *.sql.gz
 *:Zone.Identifier
+
+# Gegenereerd door scaffold/DDEV, niet in Git
+/web/sites/default/.gitignore
+/web/sites/default/settings.pantheon.php
+/web/sites/default/default.services.pantheon.preproduction.yml
+
+# Exports voor Pantheon
+*.tar.gz
