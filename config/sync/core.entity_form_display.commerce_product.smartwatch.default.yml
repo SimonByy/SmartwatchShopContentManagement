@@ -22,7 +22,7 @@ dependencies:
     - commerce
     - image
     - path
-    - text
+    - text_with_summary
 id: commerce_product.smartwatch.default
 targetEntityType: commerce_product
 bundle: smartwatch

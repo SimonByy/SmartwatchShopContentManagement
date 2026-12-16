@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.field_body
     - node.type.page
   module:
-    - text
+    - text_with_summary
 id: node.page.field_body
 field_name: field_body
 entity_type: node

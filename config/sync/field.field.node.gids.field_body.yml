@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.field_body
     - node.type.gids
   module:
-    - text
+    - text_with_summary
 id: node.gids.field_body
 field_name: field_body
 entity_type: node
